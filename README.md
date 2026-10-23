@@ -1,4 +1,4 @@
-# Cut Plan — Summer 2025
+# Cut Plan 
 
 Personal fitness tracking site for an 18-week cut plan.
 
