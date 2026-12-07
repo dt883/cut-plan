@@ -271,13 +271,13 @@ ol.steps .clock{font-family:var(--mono);font-size:12px;color:var(--muted)}
 
     <div class="box">
       <h3>Gear</h3>
-      <p class="muted">Kitchen scale · 2–3 eating bowls, 1.5 L / 6 cups, wide and microwave-safe · rice cooker · 2 foil-lined sheet pans (foil means no scrubbing) · 1 big skillet · 2 large fridge containers · 4 gallon freezer bags</p>
+      <p class="muted">Kitchen scale · instant-read thermometer · 2–3 eating bowls, 1.5 L / 6 cups, wide and microwave-safe · rice cooker · 2 foil-lined sheet pans (foil means no scrubbing) · 1 big skillet · 2 large fridge containers · 4 gallon freezer bags</p>
     </div>
 
     <div class="box">
       <ol class="steps">
         <li><div><b>Start the rice</b><span class="muted">900 g / 2 lb dry rice in the rice cooker (about 5 cups). It finishes on its own. Rinse it first if your cooker's instructions say to.<br><strong>Diner week: only 450 g / 1 lb dry</strong> (about 2½ cups) with ~630 g water. Rice is just for the 5 lunches and the 2 climb-night scoops; potatoes cover dinner.</span><div class="clock">0:00</div></div></li>
-        <li><div><b>Chicken in the oven</b><span class="muted">Oven to 425°F / 220°C. 1.4 kg / 3 lb boneless thighs on the foil-lined pans, a spray of oil, this week's chicken seasoning, toss by hand. Roast 25–30 min, to 175°F / 80°C inside.</span><div class="clock">0:05</div></div></li>
+        <li><div><b>Chicken in the oven</b><span class="muted">Oven to 425°F / 220°C. 1.4 kg / 3 lb chicken tenderloins on the foil-lined pans, a spray of oil, this week's chicken seasoning, toss by hand. (Whole breasts work too: slice each in half through its thickness first so they cook evenly.) Roast 15–20 min and pull them at 160°F / 71°C; they coast up to 165°F / 74°C while resting. Check early: breast goes from juicy to dry in a few minutes.</span><div class="clock">0:05</div></div></li>
         <li><div><b>Brown the ground meat</b><span class="muted">1.4 kg / 3 lb ground beef (93% lean) or turkey in the skillet over medium-high. Break it up, cook ~10 min until no pink, drain if needed, stir in this week's meat seasoning.</span><div class="clock">0:10</div></div></li>
         <li><div><b>Cool</b><span class="muted">Let everything sit ~15 min. Clean the skillet now and throw the foil away.</span><div class="clock">0:35</div></div></li>
         <li><div><b>Weigh, then split fridge / freezer</b><span class="muted">Weigh each cooked total and divide to get this week's portions (cooked yields vary, so this beats a fixed number). Then put half of each into a fridge container and half into a flat freezer bag. Fridge covers Sun–Wed lunch, freezer covers Wed dinner–Fri.</span><div class="clock">0:50 · done</div></div></li>
@@ -287,13 +287,14 @@ ol.steps .clock{font-family:var(--mono);font-size:12px;color:var(--muted)}
     <div class="box">
       <h3>Portion math</h3>
       <div class="flavor-grid" style="margin-top:10px">
-        <div><div class="k">Chicken · 5 lunches</div>Cooked total ÷ 5<br><span class="mono muted">typical: ~950 g → 190 g</span></div>
+        <div><div class="k">Chicken · 5 lunches</div>Cooked total ÷ 5<br><span class="mono muted">typical: ~1,000 g → 200 g</span></div>
         <div><div class="k">Ground meat · 6 dinners</div>Cooked total ÷ 6<br><span class="mono muted">typical: ~1,020 g → 170 g</span></div>
         <div><div class="k">Rice · 11 bowls + 2 climb extras</div>Cooked total ÷ 12<br><span class="mono muted">typical: ~2,100–2,300 g → 175–190 g (+85 g climb nights)</span><br><strong>Diner week:</strong> 5 lunches + 2 climb scoops → cooked total ÷ 6<br><span class="mono muted">typical: ~1,050–1,150 g → 175–190 g lunches, half that per climb scoop</span></div>
         <div><div class="k">Self-correcting rule</div>At each meal: (container weight − empty container) ÷ meals left in it. Cold rice dries out a little, so this beats a fixed number. Write the empty weight on masking tape.</div>
       </div>
     </div>
 
+    <p class="note"><strong>Keeping breast moist:</strong> pour the pan juices into the containers with the chicken, and don't cut it until it's cooled. On Mediterranean weeks (no steaming veg), add a teaspoon of water before microwaving.</p>
     <p class="note"><strong>Why freeze half:</strong> cooked meat and rice keep 3–4 days in the fridge. Freezing half means Friday's food is as good as Monday's.</p>
     <p class="note"><strong>Haitian week:</strong> if you can, toss the chicken with the epis and lime Saturday night and leave it covered in the fridge. Same cook on Sunday, much better flavor.</p>
     <p class="note"><strong>Diner week:</strong> potatoes replace rice at dinner. After the chicken comes out, roast 1.5 kg / 3.3 lb frozen diced potatoes on the pans for 25 min, weigh, divide by 6. Cook only 450 g / 1 lb dry rice (~630 g water) for lunches and the two climb-night scoops.</p>
@@ -370,7 +371,7 @@ const FLAVORS = [
 ];
 
 const STAPLES = {
-  "Protein":["Boneless chicken thighs — 1.4 kg / 3 lb","Ground beef 93% or ground turkey — 1.4 kg / 3 lb (3 × 1 lb packs)","David bars — check stock, ~10–14 a week (breakfasts, 3 pm, gym bag)","Plain nonfat Greek yogurt — 907 g / 32 oz tub (bar mornings need less)","Cottage cheese or yogurt cups — 6 × ~150 g / 5.3 oz","Protein powder — ~900 g / 2 lb tub (lasts ~a month)"],
+  "Protein":["Chicken tenderloins (or boneless skinless breasts) — 1.4 kg / 3 lb","Ground beef 93% or ground turkey — 1.4 kg / 3 lb (3 × 1 lb packs)","David bars — check stock, ~10–14 a week (breakfasts, 3 pm, gym bag)","Plain nonfat Greek yogurt — 907 g / 32 oz tub (bar mornings need less)","Cottage cheese or yogurt cups — 6 × ~150 g / 5.3 oz","Protein powder — ~900 g / 2 lb tub (lasts ~a month)"],
   "Carbs & fruit":["Jasmine rice — 900 g / 2 lb a week (buy a 4.5 kg / 10 lb bag, ~5 weeks)","Granola — 340 g / 12 oz bag (~2 weeks)","Frozen berries — 454 g / 1 lb bag","Bananas, pre-climb only — 4 (Wed, Fri, Sun + 1 spare)","Apples — 6 (~1.1 kg / 2.4 lb)","Clementines — 1 bag, 1.4 kg / 3 lb (2 = one serving)","Rice cakes — 1 pack","Honey — 1 bottle, 340 g / 12 oz (lasts months)"],
   "Pantry (lasts months)":["Salt","Black pepper","Garlic powder","Onion powder"],
   "Supplies":["Foil","Oil spray","Gallon freezer bags","Masking tape (for container empty weights)","2 frozen protein meals (backup)"]
@@ -433,14 +434,14 @@ function group(title, items, prefix){
 
 const HOW_END = " Cover with a second plate or a damp paper towel so the veg steams, microwave 3–4 min, stir. One dish and one fork to wash. The meat and carb numbers are typical; Sunday's weigh-in gives you this week's exact ones.";
 const HOW_START = "Every bowl is about 1 L / 4 cups of food (a bit more on climb nights), so use a wide, shallow, microwave-safe bowl of 1.4–1.6 L / 6 cups. That leaves room to stir. A normal cereal bowl won't hold it. Build it on the scale, taring between each part: ";
-const MEAT = {n:"Meat", a:"190 g · 170 g cooked", p:"190 g chicken at lunch, 170 g ground meat at dinner. About 45 g protein."};
+const MEAT = {n:"Meat", a:"200 g · 170 g cooked", p:"200 g chicken breast at lunch (~60 g protein), 170 g ground meat at dinner (~45 g)."};
 const BOWLS = [
   { cards:[MEAT,
       {n:"Rice", a:"175 g cooked", p:"260 g on climb nights."},
       {n:"Stir-fry veg", a:"150 g +", p:"Frozen, straight from the bag. More is fine."},
       {n:"Sauce", a:"30 g", p:"Teriyaki at lunch, gochujang mayo at dinner."}],
     order:"rice, meat, frozen veg, then sauce after microwaving.",
-    lunch:"Soy-garlic chicken 190 g + rice 175 g + stir-fry veg 150 g + teriyaki 30 g",
+    lunch:"Soy-garlic chicken 200 g + rice 175 g + stir-fry veg 150 g + teriyaki 30 g",
     dinner:"Gochujang meat 170 g + rice 175 g + stir-fry veg 150 g + gochujang mayo 30 g",
     climbTitle:"Dinner bowl with 260 g rice", climbDinner:"The extra rice is your recovery" },
   { cards:[MEAT,
@@ -448,7 +449,7 @@ const BOWLS = [
       {n:"Cucumber + tomato", a:"150 g +", p:"Raw, added after heating. No chopping: snacking cukes and cherry tomatoes."},
       {n:"Sauce", a:"40 g", p:"Tzatziki at lunch, hummus + a squeeze of lemon at dinner."}],
     order:"rice, then meat, and heat just those. Add the cucumbers, tomatoes and sauce after microwaving; they stay cold.",
-    lunch:"Shawarma chicken 190 g + rice 175 g, heated; then 150 g cucumber & tomato + 40 g tzatziki",
+    lunch:"Shawarma chicken 200 g + rice 175 g, heated; then 150 g cucumber & tomato + 40 g tzatziki",
     dinner:"Spiced meat 170 g + rice 175 g, heated; then 150 g cucumber & tomato + 40 g hummus",
     climbTitle:"Dinner bowl with 260 g rice", climbDinner:"The extra rice is your recovery (pita doesn't count tonight)", noSteam:true },
   { cards:[MEAT,
@@ -456,7 +457,7 @@ const BOWLS = [
       {n:"Fajita veg", a:"150 g +", p:"Frozen peppers & onions, straight from the bag."},
       {n:"Salsa", a:"40 g", p:"Salsa verde at lunch. Red salsa + 20 g light sour cream at dinner."}],
     order:"rice, beans, meat, frozen veg, then salsa (and sour cream) after microwaving.",
-    lunch:"Chipotle chicken 190 g + rice 175 g + black beans 60 g + fajita veg 150 g + salsa verde 40 g",
+    lunch:"Chipotle chicken 200 g + rice 175 g + black beans 60 g + fajita veg 150 g + salsa verde 40 g",
     dinner:"Taco meat 170 g + rice 175 g + black beans 60 g + fajita veg 150 g + red salsa 40 g + sour cream 20 g",
     climbTitle:"Dinner bowl with 260 g rice", climbDinner:"Beans stay at 60 g. The extra rice is your recovery" },
   { cards:[MEAT,
@@ -464,7 +465,7 @@ const BOWLS = [
       {n:"Beans · lettuce", a:"150 g · 75 + 75 g", p:"150 g frozen green beans at lunch. At dinner, 75 g green beans heated with the potatoes, then a 75 g handful of lettuce on top like a burger."},
       {n:"Sauce", a:"30 g", p:"Ranch or blue cheese at lunch. Burger sauce + pickles at dinner."}],
     order:"rice or potatoes, meat, green beans, then heat. Lettuce, pickles and sauce go on after microwaving.",
-    lunch:"Buffalo chicken 190 g + rice 175 g + green beans 150 g + ranch 30 g",
+    lunch:"Buffalo chicken 200 g + rice 175 g + green beans 150 g + ranch 30 g",
     dinner:"Burger meat 170 g + potatoes ~185 g + green beans 75 g, heated; then lettuce 75 g + burger sauce 30 g + pickles",
     climbTitle:"Dinner bowl + 85 g rice", climbDinner:"Potatoes as usual, plus a scoop from the lunch rice. That's your recovery" },
   { cards:[MEAT,
@@ -472,7 +473,7 @@ const BOWLS = [
       {n:"Mixed veg", a:"150 g +", p:"Frozen carrots, green beans and peas, straight from the bag."},
       {n:"Pikliz + sauce", a:"40 g · 30 g", p:"Pikliz at lunch. Epis mayo at dinner, plus more pikliz if you want it."}],
     order:"rice, beans, meat, frozen veg, then heat. Pikliz and epis mayo go on after microwaving.",
-    lunch:"Epis chicken 190 g + rice 175 g + kidney beans 60 g + mixed veg 150 g + pikliz 40 g",
+    lunch:"Epis chicken 200 g + rice 175 g + kidney beans 60 g + mixed veg 150 g + pikliz 40 g",
     dinner:"Epis meat 170 g + rice 175 g + kidney beans 60 g + mixed veg 150 g + epis mayo 30 g (+ pikliz)",
     climbTitle:"Dinner bowl with 260 g rice", climbDinner:"Beans stay at 60 g. The extra rice is your recovery" },
 ];
