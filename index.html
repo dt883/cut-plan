@@ -197,7 +197,7 @@ ol.steps .clock{font-family:var(--mono);font-size:12px;color:var(--muted)}
     <ul class="clean">
       <li><span><strong>Weekdays run on defaults.</strong> Breakfast, snack, lunch and dinner are the same shape every day, so you never decide what to eat Monday–Friday.</span></li>
       <li><span><strong>The deficit comes from the defaults.</strong> A default weekday lands around 2,100 kcal, a climb day around 2,350, and weekends run looser. That averages near 2,300, roughly 400–500 under what you likely burn. In practice that shows up as about 0.5 lb/week.</span></li>
-      <li><span><strong>Boredom is handled by sauce, not by recipes.</strong> Chicken and ground meat get cooked the same way every week. A 4-week flavor rotation changes the seasoning and the two sauces.</span></li>
+      <li><span><strong>Boredom is handled by sauce, not by recipes.</strong> Chicken and ground meat get cooked the same way every week. A 5-week flavor rotation changes the seasoning and the two sauces.</span></li>
       <li><span><strong>Weekends are yours, with two rules.</strong> Keep breakfast, and put protein in every meal.</span></li>
       <li><span><strong>Adjust monthly, not daily.</strong> A cheap scale jumps around, so you look at the month, a tape measure and a photo.</span></li>
     </ul>
@@ -271,7 +271,7 @@ ol.steps .clock{font-family:var(--mono);font-size:12px;color:var(--muted)}
 
     <div class="box">
       <h3>Gear</h3>
-      <p class="muted">Rice cooker · 2 foil-lined sheet pans (foil means no scrubbing) · 1 big skillet · 2 large fridge containers · 4 gallon freezer bags</p>
+      <p class="muted">Kitchen scale · 2–3 eating bowls, 1.5 L / 6 cups, wide and microwave-safe · rice cooker · 2 foil-lined sheet pans (foil means no scrubbing) · 1 big skillet · 2 large fridge containers · 4 gallon freezer bags</p>
     </div>
 
     <div class="box">
@@ -295,12 +295,13 @@ ol.steps .clock{font-family:var(--mono);font-size:12px;color:var(--muted)}
     </div>
 
     <p class="note"><strong>Why freeze half:</strong> cooked meat and rice keep 3–4 days in the fridge. Freezing half means Friday's food is as good as Monday's.</p>
+    <p class="note"><strong>Haitian week:</strong> if you can, toss the chicken with the epis and lime Saturday night and leave it covered in the fridge. Same cook on Sunday, much better flavor.</p>
     <p class="note"><strong>Diner week:</strong> potatoes replace rice at dinner. After the chicken comes out, roast 1.5 kg / 3.3 lb frozen diced potatoes on the pans for 25 min, weigh, divide by 6. Cook only 450 g / 1 lb dry rice (~630 g water) for lunches and the two climb-night scoops.</p>
   </section>
 
   <!-- FLAVORS -->
   <section class="panel" id="flavors" role="tabpanel" aria-labelledby="t-flavors" hidden>
-    <h2>Four-week flavor rotation</h2>
+    <h2>Five-week flavor rotation</h2>
     <p class="muted">Same cook, different week. All sauces are store-bought or two-ingredient mixes, so nothing gets chopped.</p>
 
     <div class="chips" role="group" aria-label="Flavor week" id="flavorChips"></div>
@@ -356,24 +357,27 @@ ol.steps .clock{font-family:var(--mono);font-size:12px;color:var(--muted)}
 
 <script>
 const FLAVORS = [
-  { name:"Korean", chicken:"3 tbsp soy sauce + 4 garlic cloves + 2 tbsp brown sugar, or 120 ml / ½ cup bulgogi marinade", meat:"2 tbsp gochujang + 2 tbsp soy + 1 tsp sesame oil", a:"Teriyaki sauce, 30 g", b:"Gochujang mayo, 30 g (2 parts light mayo : 1 part gochujang)", veg:"Frozen stir-fry veg, 150 g", carb:"Rice, 175 g cooked",
-    buy:["Frozen stir-fry veg — 1.8 kg / 4 lb (4 × 1 lb bags)","Teriyaki sauce — 1 bottle, 295 ml / 10 fl oz","Gochujang — 1 tub, 500 g / 17.6 oz (lasts months)","Light mayo — 1 jar, 887 ml / 30 fl oz (lasts months)","Bulgogi marinade — 1 bottle, 500 g / 17.6 oz (or brown sugar)","Sesame oil — small bottle (lasts months)"] },
+  { name:"Korean", chicken:"3 tbsp soy sauce + 1 tbsp jarred minced garlic + 2 tbsp brown sugar, or 120 ml / ½ cup bulgogi marinade", meat:"2 tbsp gochujang + 2 tbsp soy + 1 tsp sesame oil", a:"Teriyaki sauce, 30 g", b:"Gochujang mayo, 30 g (2 parts light mayo : 1 part gochujang)", veg:"Frozen stir-fry veg, 150 g", carb:"Rice, 175 g cooked",
+    buy:["Frozen stir-fry veg — 1.8 kg / 4 lb (4 × 1 lb bags)","Teriyaki sauce — 1 bottle, 295 ml / 10 fl oz","Gochujang — 1 tub, 500 g / 17.6 oz (lasts months)","Light mayo — 1 jar, 887 ml / 30 fl oz (lasts months)","Bulgogi marinade — 1 bottle, 500 g / 17.6 oz (or brown sugar + minced garlic)","Soy sauce — 1 bottle, 296 ml / 10 fl oz (lasts months)","Jarred minced garlic — small jar (lasts months; skip if using bulgogi)","Brown sugar — small bag (lasts months; skip if using bulgogi)","Sesame oil — small bottle (lasts months)"] },
   { name:"Mediterranean", chicken:"2 tbsp shawarma seasoning (or Greek / gyro seasoning) + juice of 1 lemon", meat:"1 tsp each cumin, coriander, oregano, garlic powder + salt", a:"Tzatziki, 40 g", b:"Hummus, 40 g + squeeze of lemon", veg:"Snacking cucumbers + cherry tomatoes, 150 g, no chopping", carb:"Rice, 175 g cooked (or 1 pita, ~60 g, some nights)",
     buy:["Snacking cucumbers — 900 g / 2 lb","Cherry tomatoes — 900 g / 2 lb (3 × 10 oz pints)","Tzatziki — 454 g / 16 oz tub","Hummus — 283 g / 10 oz tub","Lemons — 2","Shawarma seasoning — 1 jar (or Greek / gyro seasoning, e.g. Cavender's)","Cumin, coriander, oregano (lasts months)","Pita (optional) — 1 pack of 6"] },
   { name:"Burrito bowl", chicken:"2 tbsp chipotle or taco seasoning + juice of 1 lime", meat:"2 taco seasoning packets + 120 ml / ½ cup water", a:"Salsa verde, 40 g", b:"Red salsa, 40 g + light sour cream, 20 g", veg:"Frozen fajita peppers & onions, 150 g", carb:"Rice, 175 g cooked + 60 g black beans",
     buy:["Frozen fajita peppers & onions — 1.8 kg / 4 lb (4 × 1 lb bags)","Black beans, canned — 3 × 425 g / 15 oz cans","Taco seasoning — 3 packets × 28 g / 1 oz","Salsa verde — 1 jar, 454 g / 16 oz","Red salsa — 1 jar, 454 g / 16 oz","Light sour cream — 227 g / 8 oz tub","Limes — 2"] },
-  { name:"Diner", chicken:"Buffalo: roast plain, then toss with 60 ml / ¼ cup hot sauce + 15 g melted butter", meat:"1 tsp each salt, pepper, onion powder, garlic powder (burger bowl)", a:"Light ranch or blue cheese, 30 g", b:"Burger sauce, 30 g (light mayo + ketchup + relish) + pickles", veg:"Frozen green beans at lunch, shredded lettuce at dinner, 150 g", carb:"Rice at lunch; roasted potatoes at dinner (cooked total ÷ 6)",
-    buy:["Frozen diced potatoes — 1.8 kg / 4 lb (2 × 2 lb bags)","Frozen green beans — 900 g / 2 lb","Shredded lettuce — 2 × 283 g / 10 oz bags","Buffalo hot sauce — 1 bottle, 355 ml / 12 fl oz","Light ranch — 1 bottle, 473 ml / 16 fl oz","Pickle chips — 1 jar, 680 g / 24 oz","Ketchup, relish, light mayo (lasts months)","Butter (small amount)"] },
+  { name:"Diner", chicken:"Buffalo: roast plain, then toss with 60 ml / ¼ cup hot sauce + 15 g melted butter", meat:"1 tsp each salt, pepper, onion powder, garlic powder (burger bowl)", a:"Light ranch or blue cheese, 30 g", b:"Burger sauce, 30 g (light mayo + ketchup + relish) + pickles", veg:"Frozen green beans, 150 g at lunch. Dinner: 75 g green beans + 75 g shredded lettuce", carb:"Rice at lunch; roasted potatoes at dinner (cooked total ÷ 6)",
+    buy:["Frozen diced potatoes — 1.8 kg / 4 lb (2 × 2 lb bags)","Frozen green beans — 1.4 kg / 3 lb","Shredded lettuce — 2 × 283 g / 10 oz bags","Buffalo hot sauce — 1 bottle, 355 ml / 12 fl oz","Light ranch — 1 bottle, 473 ml / 16 fl oz","Pickle chips — 1 jar, 680 g / 24 oz","Ketchup, relish, light mayo (lasts months)","Butter (small amount)"] },
+  { name:"Haitian", chicken:"4 tbsp epis + juice of 1 lime + 1 tsp salt (skip the salt if the epis is already salty). Best marinated overnight", meat:"3 tbsp epis + 1 tbsp tomato paste + 1 Maggi cube crumbled + 60 ml / ¼ cup water, simmer 2–3 min", a:"Pikliz, 40 g", b:"Epis mayo, 30 g (2 parts light mayo : 1 part epis + squeeze of lime), more pikliz if you want", veg:"Frozen mixed veg (carrots, green beans, peas), 150 g", carb:"Rice, 175 g cooked + 60 g red kidney beans (lazy diri ak pwa)",
+    buy:["Epis — ~11 tbsp / 165 g a week from your stash: 4 chicken, 3 meat, ~4 for the mayo (freeze the rest in an ice cube tray, 1 cube ≈ 1 tbsp)","Pikliz — 1 jar, ~450 g / 16 oz (Caribbean grocery, or a homemade batch)","Red kidney beans, canned — 3 × 425 g / 15 oz cans","Frozen mixed veg — 1.8 kg / 4 lb (4 × 1 lb bags)","Limes — 2","Tomato paste — 1 small can, 170 g / 6 oz","Maggi cubes — 1 pack (lasts months)","Light mayo (lasts months)"] },
 ];
 
 const STAPLES = {
-  "Protein":["Boneless chicken thighs — 1.4 kg / 3 lb","Ground beef 93% or ground turkey — 1.4 kg / 3 lb (3 × 1 lb packs)","David bars — stocked through Nov","Plain nonfat Greek yogurt — 907 g / 32 oz tub (bar mornings need less)","Cottage cheese or yogurt cups — 6 × ~150 g / 5.3 oz","Protein powder — ~900 g / 2 lb tub (lasts ~a month)"],
+  "Protein":["Boneless chicken thighs — 1.4 kg / 3 lb","Ground beef 93% or ground turkey — 1.4 kg / 3 lb (3 × 1 lb packs)","David bars — check stock, ~10–14 a week (breakfasts, 3 pm, gym bag)","Plain nonfat Greek yogurt — 907 g / 32 oz tub (bar mornings need less)","Cottage cheese or yogurt cups — 6 × ~150 g / 5.3 oz","Protein powder — ~900 g / 2 lb tub (lasts ~a month)"],
   "Carbs & fruit":["Jasmine rice — 900 g / 2 lb a week (buy a 4.5 kg / 10 lb bag, ~5 weeks)","Granola — 340 g / 12 oz bag (~2 weeks)","Frozen berries — 454 g / 1 lb bag","Bananas, pre-climb only — 4 (Wed, Fri, Sun + 1 spare)","Apples — 6 (~1.1 kg / 2.4 lb)","Clementines — 1 bag, 1.4 kg / 3 lb (2 = one serving)","Rice cakes — 1 pack","Honey — 1 bottle, 340 g / 12 oz (lasts months)"],
-  "Supplies":["Foil","Oil spray","Gallon freezer bags","2 frozen protein meals (backup)"]
+  "Pantry (lasts months)":["Salt","Black pepper","Garlic powder","Onion powder"],
+  "Supplies":["Foil","Oil spray","Gallon freezer bags","Masking tape (for container empty weights)","2 frozen protein meals (backup)"]
 };
 
 // Current week is whatever you last picked on Your days (no date math, so the schedule can shift).
-function loadCur(){ try { const v = parseInt(localStorage.getItem("apc-current"),10); return v>=0 && v<4 ? v : 3; } catch(e){ return 3; } }
+function loadCur(){ try { const v = parseInt(localStorage.getItem("apc-current"),10); return v>=0 && v<FLAVORS.length ? v : 3; } catch(e){ return 3; } }
 let NOW = loadCur();
 function setCur(i){ NOW = i; try { localStorage.setItem("apc-current", String(i)); } catch(e){} }
 let flavorSel = NOW;
@@ -428,7 +432,7 @@ function group(title, items, prefix){
 }
 
 const HOW_END = " Cover with a second plate or a damp paper towel so the veg steams, microwave 3–4 min, stir. One dish and one fork to wash. The meat and carb numbers are typical; Sunday's weigh-in gives you this week's exact ones.";
-const HOW_START = "These are big meals, so use a big dish: a full dinner plate or a 1.5 L / 6-cup bowl. A normal cereal bowl won't hold it. Build it on the scale, taring between each part: ";
+const HOW_START = "Every bowl is about 1 L / 4 cups of food (a bit more on climb nights), so use a wide, shallow, microwave-safe bowl of 1.4–1.6 L / 6 cups. That leaves room to stir. A normal cereal bowl won't hold it. Build it on the scale, taring between each part: ";
 const MEAT = {n:"Meat", a:"190 g · 170 g cooked", p:"190 g chicken at lunch, 170 g ground meat at dinner. About 45 g protein."};
 const BOWLS = [
   { cards:[MEAT,
@@ -457,12 +461,20 @@ const BOWLS = [
     climbTitle:"Dinner bowl with 260 g rice", climbDinner:"Beans stay at 60 g. The extra rice is your recovery" },
   { cards:[MEAT,
       {n:"Rice · potatoes", a:"175 g · ~185 g", p:"Rice at lunch. Roasted potatoes at dinner: cooked total ÷ 6."},
-      {n:"Beans · lettuce", a:"150 g +", p:"Frozen green beans at lunch. Shredded lettuce at dinner, added cold after heating."},
+      {n:"Beans · lettuce", a:"150 g · 75 + 75 g", p:"150 g frozen green beans at lunch. At dinner, 75 g green beans heated with the potatoes, then a 75 g handful of lettuce on top like a burger."},
       {n:"Sauce", a:"30 g", p:"Ranch or blue cheese at lunch. Burger sauce + pickles at dinner."}],
-    order:"rice or potatoes, meat, green beans (lunch only), then heat. Lettuce, pickles and sauce go on after microwaving.",
+    order:"rice or potatoes, meat, green beans, then heat. Lettuce, pickles and sauce go on after microwaving.",
     lunch:"Buffalo chicken 190 g + rice 175 g + green beans 150 g + ranch 30 g",
-    dinner:"Burger meat 170 g + potatoes ~185 g, heated; then lettuce 150 g + burger sauce 30 g + pickles",
+    dinner:"Burger meat 170 g + potatoes ~185 g + green beans 75 g, heated; then lettuce 75 g + burger sauce 30 g + pickles",
     climbTitle:"Dinner bowl + 85 g rice", climbDinner:"Potatoes as usual, plus a scoop from the lunch rice. That's your recovery" },
+  { cards:[MEAT,
+      {n:"Rice + beans", a:"175 g + 60 g", p:"Red kidney beans. Rice goes to 260 g on climb nights; beans stay at 60 g."},
+      {n:"Mixed veg", a:"150 g +", p:"Frozen carrots, green beans and peas, straight from the bag."},
+      {n:"Pikliz + sauce", a:"40 g · 30 g", p:"Pikliz at lunch. Epis mayo at dinner, plus more pikliz if you want it."}],
+    order:"rice, beans, meat, frozen veg, then heat. Pikliz and epis mayo go on after microwaving.",
+    lunch:"Epis chicken 190 g + rice 175 g + kidney beans 60 g + mixed veg 150 g + pikliz 40 g",
+    dinner:"Epis meat 170 g + rice 175 g + kidney beans 60 g + mixed veg 150 g + epis mayo 30 g (+ pikliz)",
+    climbTitle:"Dinner bowl with 260 g rice", climbDinner:"Beans stay at 60 g. The extra rice is your recovery" },
 ];
 
 function renderDays(i){
